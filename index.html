@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+
+    <title>
+      360 Panoráma Viewer — ingyenes equirectangular 360° megtekintő böngészőben
+    </title>
+    <meta
+      name="description"
+      content="Ingyenes 360° panoráma megtekintő: húzd be az equirectangular JPEG-et (DJI Mavic és más drónok), forgasd, nagyítsd. Nincs feltöltés szerverre — minden a böngésződben fut."
+    />
+    <meta
+      name="keywords"
+      content="360 panoráma, panorámakép megtekintő, equirectangular viewer, gömbpanoráma, DJI panorama, DJI Mavic 360, photo sphere viewer, 360 fokos kép, böngészőben"
+    />
+    <meta name="author" content="360 Panoráma Viewer" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Dinamikus canonical + Open Graph + JSON-LD: Vite build injektálja (VERCEL_URL / VITE_SITE_URL) -->
+    %SEO_EXTRAS%
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
